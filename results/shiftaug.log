@@ -1,0 +1,39 @@
+/dataset/drone/oss/litrf-uav/litrf/train.py:70: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  Xtr_gpu = torch.from_numpy(np.asarray(Xtr)).to(dev); ytr_gpu = torch.from_numpy(ytr).to(dev)
+{'epoch': 1, 'train_loss': 1.3547371001470656, 'val_acc': 0.841468253968254, 'elapsed_s': 25.0}
+{'epoch': 2, 'train_loss': 0.6658763053871336, 'val_acc': 0.8802579365079365, 'elapsed_s': 49.2}
+{'epoch': 3, 'train_loss': 0.5726370950539906, 'val_acc': 0.772718253968254, 'elapsed_s': 73.4}
+{'epoch': 4, 'train_loss': 0.5254397383758, 'val_acc': 0.9211309523809523, 'elapsed_s': 97.6}
+{'epoch': 5, 'train_loss': 0.48841566713083356, 'val_acc': 0.9450396825396825, 'elapsed_s': 121.8}
+{'epoch': 6, 'train_loss': 0.4620706006174996, 'val_acc': 0.9482142857142857, 'elapsed_s': 146.0}
+{'epoch': 7, 'train_loss': 0.44255695797148203, 'val_acc': 0.9369047619047619, 'elapsed_s': 170.2}
+{'epoch': 8, 'train_loss': 0.4278135924112229, 'val_acc': 0.9531746031746032, 'elapsed_s': 194.5}
+{'epoch': 9, 'train_loss': 0.4146502510422752, 'val_acc': 0.9462301587301587, 'elapsed_s': 218.7}
+{'epoch': 10, 'train_loss': 0.4005738662821906, 'val_acc': 0.9573412698412699, 'elapsed_s': 242.9}
+{'epoch': 11, 'train_loss': 0.39128471485206057, 'val_acc': 0.9674603174603175, 'elapsed_s': 267.1}
+{'epoch': 12, 'train_loss': 0.3823129605679285, 'val_acc': 0.9694444444444444, 'elapsed_s': 291.3}
+{'epoch': 13, 'train_loss': 0.3735581967092696, 'val_acc': 0.9689484126984127, 'elapsed_s': 315.5}
+{'epoch': 14, 'train_loss': 0.36897500781785875, 'val_acc': 0.971031746031746, 'elapsed_s': 339.7}
+{'epoch': 15, 'train_loss': 0.3662535648970377, 'val_acc': 0.9702380952380952, 'elapsed_s': 358.5}
+{
+  "shift_0pct": {
+    "acc": 0.9718253968253968,
+    "macro_f1": 0.9716924858932335
+  },
+  "shift_5pct": {
+    "acc": 0.9738095238095238,
+    "macro_f1": 0.9736593880297449
+  },
+  "shift_10pct": {
+    "acc": 0.9740079365079365,
+    "macro_f1": 0.9738791729707795
+  },
+  "shift_25pct": {
+    "acc": 0.972718253968254,
+    "macro_f1": 0.9726229975977102
+  },
+  "shift_50pct": {
+    "acc": 0.9728670634920635,
+    "macro_f1": 0.9727284290586462
+  }
+}

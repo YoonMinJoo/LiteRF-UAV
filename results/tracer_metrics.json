@@ -1,0 +1,133 @@
+{
+  "overall": {
+    "n_images": 2000,
+    "bursts_per_image": 36.1,
+    "burst_in_label": 0.3109,
+    "label_hit": 0.7347
+  },
+  "by_location": {
+    "indoor01": {
+      "n_images": 318,
+      "bursts_per_image": 30.4,
+      "burst_in_label": 0.3369,
+      "label_hit": 0.6972
+    },
+    "indoor02": {
+      "n_images": 332,
+      "bursts_per_image": 31.3,
+      "burst_in_label": 0.3337,
+      "label_hit": 0.7329
+    },
+    "indoor03": {
+      "n_images": 332,
+      "bursts_per_image": 30.7,
+      "burst_in_label": 0.3197,
+      "label_hit": 0.7972
+    },
+    "outdoor01": {
+      "n_images": 330,
+      "bursts_per_image": 44.4,
+      "burst_in_label": 0.3357,
+      "label_hit": 0.6785
+    },
+    "outdoor02": {
+      "n_images": 339,
+      "bursts_per_image": 40.6,
+      "burst_in_label": 0.2984,
+      "label_hit": 0.7415
+    },
+    "outdoor03": {
+      "n_images": 349,
+      "bursts_per_image": 39.1,
+      "burst_in_label": 0.2545,
+      "label_hit": 0.7703
+    }
+  },
+  "by_uav": {
+    "uav01": {
+      "n_images": 119,
+      "bursts_per_image": 21.7,
+      "burst_in_label": 0.2649,
+      "label_hit": 0.6285
+    },
+    "uav02": {
+      "n_images": 136,
+      "bursts_per_image": 16.8,
+      "burst_in_label": 0.6678,
+      "label_hit": 0.6223
+    },
+    "uav03": {
+      "n_images": 152,
+      "bursts_per_image": 15.3,
+      "burst_in_label": 0.521,
+      "label_hit": 0.7639
+    },
+    "uav04": {
+      "n_images": 140,
+      "bursts_per_image": 36.3,
+      "burst_in_label": 0.4664,
+      "label_hit": 0.7685
+    },
+    "uav05": {
+      "n_images": 146,
+      "bursts_per_image": 34.9,
+      "burst_in_label": 0.5338,
+      "label_hit": 0.8229
+    },
+    "uav06": {
+      "n_images": 142,
+      "bursts_per_image": 42.7,
+      "burst_in_label": 0.4838,
+      "label_hit": 0.9826
+    },
+    "uav07": {
+      "n_images": 126,
+      "bursts_per_image": 16.9,
+      "burst_in_label": 0.4988,
+      "label_hit": 0.9413
+    },
+    "uav08": {
+      "n_images": 152,
+      "bursts_per_image": 67.6,
+      "burst_in_label": 0.1504,
+      "label_hit": 0.5398
+    },
+    "uav09": {
+      "n_images": 145,
+      "bursts_per_image": 33.3,
+      "burst_in_label": 0.3765,
+      "label_hit": 0.6028
+    },
+    "uav10": {
+      "n_images": 138,
+      "bursts_per_image": 50.3,
+      "burst_in_label": 0.0848,
+      "label_hit": 0.4235
+    },
+    "uav11": {
+      "n_images": 158,
+      "bursts_per_image": 31.4,
+      "burst_in_label": 0.5047,
+      "label_hit": 0.962
+    },
+    "uav12": {
+      "n_images": 151,
+      "bursts_per_image": 45.3,
+      "burst_in_label": 0.0956,
+      "label_hit": 0.696
+    },
+    "uav13": {
+      "n_images": 153,
+      "bursts_per_image": 49.9,
+      "burst_in_label": 0.318,
+      "label_hit": 0.9849
+    },
+    "uav14": {
+      "n_images": 142,
+      "bursts_per_image": 36.8,
+      "burst_in_label": 0.0812,
+      "label_hit": 0.704
+    }
+  },
+  "sec_per_image": 0.079
+}
